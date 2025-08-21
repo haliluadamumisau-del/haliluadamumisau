@@ -1,0 +1,27 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shafi na Assignment</title>
+</head>
+<body>
+
+    <h1>Sunana: Yusuf Musa</h1>
+    <h2>Assignment - HTML</h2>
+
+    <h3>Abubuwan da nake so:</h3>
+    <ul>
+        <li>Karatun coding</li>
+        <li>Kallon fina-finai</li>
+        <li>Wasanni</li>
+    </ul>
+
+    <h3>Hotona:</h3>
+    <img src="https://via.placeholder.com/200" alt="Hoton test" width="200">
+
+    <h3>Link zuwa Google:</h3>
+    <a href="https://www.google.com" target="_blank">Danna nan ka je Google</a>
+
+</body>
+</html>
+```
